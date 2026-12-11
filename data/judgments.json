@@ -1,0 +1,167 @@
+[
+  {
+    "id": "pd-date13",
+    "query": "date_range endpoint excludes last date",
+    "library": "pandas",
+    "version": "1.3.5",
+    "relevant": [
+      "pd-date-old"
+    ]
+  },
+  {
+    "id": "pd-date22",
+    "query": "date_range endpoint excludes last date",
+    "library": "pandas",
+    "version": "2.2.0",
+    "relevant": [
+      "pd-date-new"
+    ]
+  },
+  {
+    "id": "pd-lines12",
+    "query": "ParserError too many fields read_csv skip bad lines",
+    "library": "pandas",
+    "version": "1.2",
+    "relevant": [
+      "pd-csv-old"
+    ]
+  },
+  {
+    "id": "pd-lines21",
+    "query": "ParserError too many fields read_csv skip bad lines",
+    "library": "pandas",
+    "version": "2.1",
+    "relevant": [
+      "pd-csv-new"
+    ]
+  },
+  {
+    "id": "np-q121",
+    "query": "nearest quantile estimate keyword",
+    "library": "numpy",
+    "version": "1.21",
+    "relevant": [
+      "np-quant-old"
+    ]
+  },
+  {
+    "id": "np-q126",
+    "query": "nearest quantile estimate keyword",
+    "library": "numpy",
+    "version": "1.26",
+    "relevant": [
+      "np-quant-new"
+    ]
+  },
+  {
+    "id": "pd-append",
+    "query": "AttributeError: DataFrame object has no attribute append",
+    "library": "pandas",
+    "version": "2.0",
+    "relevant": [
+      "pd-append-gone"
+    ]
+  },
+  {
+    "id": "pd-tw",
+    "query": "TensorWatch text_vis crashes on append",
+    "library": "pandas",
+    "version": "2.2.2",
+    "relevant": [
+      "pd-append-issue",
+      "pd-append-gone"
+    ]
+  },
+  {
+    "id": "np-alias",
+    "query": "numpy==1.24.4\nAttributeError: module 'numpy' has no attribute 'float'",
+    "library": "",
+    "version": "",
+    "relevant": [
+      "np-float-gone",
+      "np-float-issue"
+    ]
+  },
+  {
+    "id": "np-ragged",
+    "query": "ValueError inhomogeneous shape when creating array",
+    "library": "numpy",
+    "version": "1.24",
+    "relevant": [
+      "np-ragged-error"
+    ]
+  },
+  {
+    "id": "np-range",
+    "query": "ndarray.ptp disappeared after upgrade",
+    "library": "",
+    "version": "",
+    "relevant": [
+      "np-ptp"
+    ]
+  },
+  {
+    "id": "pd-onecol",
+    "query": "TypeError: read_csv() got an unexpected keyword argument 'squeeze'",
+    "library": "pandas",
+    "version": "2.0",
+    "relevant": [
+      "pd-squeeze"
+    ]
+  },
+  {
+    "id": "np-clean",
+    "query": "nan_to_num throws a copy error with list input",
+    "library": "numpy",
+    "version": "2.1",
+    "relevant": [
+      "np-copy-issue",
+      "np-copy"
+    ]
+  },
+  {
+    "id": "pd-items",
+    "query": "Traceback (most recent call last):\n  File \"worker.py\", line 7, in run\n    df.iteritems()\nAttributeError: 'DataFrame' object has no attribute 'iteritems'",
+    "library": "pandas",
+    "version": "2.1",
+    "relevant": [
+      "pd-items"
+    ]
+  },
+  {
+    "id": "np-density",
+    "query": "np.histogram says unexpected keyword normed",
+    "library": "",
+    "version": "",
+    "relevant": [
+      "np-hist"
+    ]
+  },
+  {
+    "id": "np-warn",
+    "query": "VisibleDeprecationWarning nested ragged sequences",
+    "library": "numpy",
+    "version": "1.21",
+    "relevant": [
+      "np-ragged-warn"
+    ]
+  },
+  {
+    "id": "np-endian",
+    "query": "newbyteorder missing from my ndarray",
+    "library": "numpy",
+    "version": "2.0",
+    "relevant": [
+      "np-byteorder"
+    ]
+  },
+  {
+    "id": "pd-duration",
+    "query": "to_timedelta ambiguous year duration",
+    "library": "pandas",
+    "version": "2.1",
+    "relevant": [
+      "pd-duration"
+    ]
+  }
+]
