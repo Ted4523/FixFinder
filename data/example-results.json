@@ -1,0 +1,380 @@
+{
+  "queries": [
+    {
+      "id": "pd-date13",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-date-old",
+          "pd-date-new"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-date-old",
+          "pd-date-new"
+        ]
+      }
+    },
+    {
+      "id": "pd-date22",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 0.5,
+        "top5": [
+          "pd-date-old",
+          "pd-date-new"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-date-new",
+          "pd-date-old"
+        ]
+      }
+    },
+    {
+      "id": "pd-lines12",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-csv-old",
+          "pd-csv-new",
+          "pd-squeeze"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-csv-old",
+          "pd-csv-new",
+          "pd-squeeze"
+        ]
+      }
+    },
+    {
+      "id": "pd-lines21",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 0.5,
+        "top5": [
+          "pd-csv-old",
+          "pd-csv-new",
+          "pd-squeeze"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-csv-new",
+          "pd-csv-old",
+          "pd-squeeze"
+        ]
+      }
+    },
+    {
+      "id": "np-q121",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 0.5,
+        "top5": [
+          "np-quant-new",
+          "np-quant-old"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-quant-old",
+          "np-quant-new"
+        ]
+      }
+    },
+    {
+      "id": "np-q126",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-quant-new",
+          "np-quant-old"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-quant-new",
+          "np-quant-old"
+        ]
+      }
+    },
+    {
+      "id": "pd-append",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-append-gone",
+          "pd-append-warn",
+          "pd-append-issue",
+          "pd-items"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-append-gone",
+          "pd-items",
+          "pd-append-warn",
+          "pd-append-issue"
+        ]
+      }
+    },
+    {
+      "id": "pd-tw",
+      "baseline": {
+        "p5": 0.4,
+        "rr": 1.0,
+        "top5": [
+          "pd-append-issue",
+          "pd-append-warn",
+          "pd-append-gone"
+        ]
+      },
+      "aware": {
+        "p5": 0.4,
+        "rr": 1.0,
+        "top5": [
+          "pd-append-issue",
+          "pd-append-gone",
+          "pd-append-warn"
+        ]
+      }
+    },
+    {
+      "id": "np-alias",
+      "baseline": {
+        "p5": 0.4,
+        "rr": 1.0,
+        "top5": [
+          "np-float-issue",
+          "np-float-gone",
+          "np-float-warn",
+          "np-copy-issue"
+        ]
+      },
+      "aware": {
+        "p5": 0.4,
+        "rr": 1.0,
+        "top5": [
+          "np-float-issue",
+          "np-float-gone",
+          "np-float-warn",
+          "np-copy-issue"
+        ]
+      }
+    },
+    {
+      "id": "np-ragged",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-ragged-error",
+          "np-copy",
+          "np-ragged-warn",
+          "np-copy-issue",
+          "np-byteorder"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-ragged-error",
+          "np-copy",
+          "np-ragged-warn",
+          "np-copy-issue",
+          "np-byteorder"
+        ]
+      }
+    },
+    {
+      "id": "np-range",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-ptp",
+          "np-byteorder"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-ptp",
+          "np-byteorder"
+        ]
+      }
+    },
+    {
+      "id": "pd-onecol",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-squeeze",
+          "pd-csv-new",
+          "pd-csv-old"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-squeeze",
+          "pd-csv-new",
+          "pd-csv-old"
+        ]
+      }
+    },
+    {
+      "id": "np-clean",
+      "baseline": {
+        "p5": 0.4,
+        "rr": 1.0,
+        "top5": [
+          "np-copy-issue",
+          "np-copy",
+          "np-ragged-warn"
+        ]
+      },
+      "aware": {
+        "p5": 0.4,
+        "rr": 1.0,
+        "top5": [
+          "np-copy-issue",
+          "np-copy",
+          "np-ragged-warn"
+        ]
+      }
+    },
+    {
+      "id": "pd-items",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-items",
+          "pd-append-gone",
+          "pd-append-issue",
+          "pd-append-warn"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-items",
+          "pd-append-gone",
+          "pd-append-issue",
+          "pd-append-warn"
+        ]
+      }
+    },
+    {
+      "id": "np-density",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-hist"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-hist"
+        ]
+      }
+    },
+    {
+      "id": "np-warn",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-ragged-warn",
+          "np-ragged-error"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-ragged-warn",
+          "np-ragged-error"
+        ]
+      }
+    },
+    {
+      "id": "np-endian",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-byteorder",
+          "np-ptp"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "np-byteorder",
+          "np-ptp"
+        ]
+      }
+    },
+    {
+      "id": "pd-duration",
+      "baseline": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-duration"
+        ]
+      },
+      "aware": {
+        "p5": 0.2,
+        "rr": 1.0,
+        "top5": [
+          "pd-duration"
+        ]
+      }
+    }
+  ],
+  "mean": {
+    "baseline": {
+      "p5": 0.23333333333333334,
+      "rr": 0.9166666666666666
+    },
+    "aware": {
+      "p5": 0.23333333333333334,
+      "rr": 1.0
+    }
+  }
+}
